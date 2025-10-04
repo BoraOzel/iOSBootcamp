@@ -1,0 +1,24 @@
+
+/* Class = "UIButton"; configuration.title = "Stocks"; ObjectID = "9mA-HP-JU8"; */
+"9mA-HP-JU8.configuration.title" = "Stocks";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "9mA-HP-JU8"; */
+"9mA-HP-JU8.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Bank Account"; ObjectID = "Dzz-28-Lbd"; */
+"Dzz-28-Lbd.text" = "Bank Account";
+
+/* Class = "UILabel"; text = "$3500"; ObjectID = "T5G-s1-H7d"; */
+"T5G-s1-H7d.text" = "$3500";
+
+/* Class = "UIButton"; configuration.title = "Withdraw "; ObjectID = "ZRL-FZ-6Y6"; */
+"ZRL-FZ-6Y6.configuration.title" = "Withdraw ";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "ZRL-FZ-6Y6"; */
+"ZRL-FZ-6Y6.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Deposit"; ObjectID = "dYa-GM-TWS"; */
+"dYa-GM-TWS.configuration.title" = "Deposit";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "dYa-GM-TWS"; */
+"dYa-GM-TWS.normalTitle" = "Button";

@@ -1,0 +1,39 @@
+
+/* Class = "UILabel"; text = "20 Min"; ObjectID = "2m5-xU-8Es"; */
+"2m5-xU-8Es.text" = "20 Dk";
+
+/* Class = "UILabel"; text = "Beef Cheese"; ObjectID = "FKM-C6-6qy"; */
+"FKM-C6-6qy.text" = "Etli Peynirli";
+
+/* Class = "UILabel"; text = "Delivery"; ObjectID = "Ov6-bZ-X5G"; */
+"Ov6-bZ-X5G.text" = "Teslimat";
+
+/* Class = "UIButton"; configuration.title = "Pepper"; ObjectID = "aDq-ls-k2E"; */
+"aDq-ls-k2E.configuration.title" = "Biber";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "aDq-ls-k2E"; */
+"aDq-ls-k2E.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "ADD TO CART"; ObjectID = "bXs-1e-eTc"; */
+"bXs-1e-eTc.configuration.title" = "SEPETE EKLE";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "bXs-1e-eTc"; */
+"bXs-1e-eTc.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Sausage"; ObjectID = "ei4-79-kth"; */
+"ei4-79-kth.configuration.title" = "Sucuk";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "ei4-79-kth"; */
+"ei4-79-kth.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Cheese"; ObjectID = "m5s-HA-nUH"; */
+"m5s-HA-nUH.configuration.title" = "Peynir";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "m5s-HA-nUH"; */
+"m5s-HA-nUH.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "$ 5.98"; ObjectID = "tOJ-1S-zxb"; */
+"tOJ-1S-zxb.text" = "200 ₺";
+
+/* Class = "UILabel"; text = "Meat lover, get raedy to meet your pizza!"; ObjectID = "vMj-VL-3zU"; */
+"vMj-VL-3zU.text" = "Et sever, pizzanla tanışmaya hazırlan!";
