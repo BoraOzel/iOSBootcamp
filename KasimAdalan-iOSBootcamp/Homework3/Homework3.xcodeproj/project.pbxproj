@@ -6,30 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0F896F1A2E90EE1C0077FFA2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F896F112E90EE1C0077FFA2 /* Assets.xcassets */; };
+		0F896F1C2E90EE1C0077FFA2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0F896F142E90EE1C0077FFA2 /* LaunchScreen.storyboard */; };
+		0F896F1D2E90EE1C0077FFA2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0F896F162E90EE1C0077FFA2 /* Main.storyboard */; };
+		0F896F1E2E90EE1C0077FFA2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F896F102E90EE1C0077FFA2 /* AppDelegate.swift */; };
+		0F896F1F2E90EE1C0077FFA2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F896F172E90EE1C0077FFA2 /* SceneDelegate.swift */; };
+		0F896F202E90EE1C0077FFA2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F896F182E90EE1C0077FFA2 /* ViewController.swift */; };
+		0F896F222E90EE2C0077FFA2 /* Michroma-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0F896F212E90EE2C0077FFA2 /* Michroma-Regular.ttf */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		0F896F102E90EE1C0077FFA2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0F896F112E90EE1C0077FFA2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0F896F122E90EE1C0077FFA2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0F896F132E90EE1C0077FFA2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0F896F152E90EE1C0077FFA2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		0F896F172E90EE1C0077FFA2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		0F896F182E90EE1C0077FFA2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		0F896F212E90EE2C0077FFA2 /* Michroma-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Michroma-Regular.ttf"; sourceTree = "<group>"; };
+		0F896F232E90F4650077FFA2 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		0F896F242E90F4650077FFA2 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Main.strings; sourceTree = "<group>"; };
 		0FDB2B1A2E905A3C00AB7133 /* Homework3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Homework3.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		0FDB2B2C2E905A3D00AB7133 /* Exceptions for "Homework3" folder in "Homework3" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 0FDB2B192E905A3C00AB7133 /* Homework3 */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		0FDB2B1C2E905A3C00AB7133 /* Homework3 */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				0FDB2B2C2E905A3D00AB7133 /* Exceptions for "Homework3" folder in "Homework3" target */,
-			);
-			path = Homework3;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		0FDB2B172E905A3C00AB7133 /* Frameworks */ = {
@@ -42,10 +41,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0F896F0F2E90EE1C0077FFA2 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				0F896F212E90EE2C0077FFA2 /* Michroma-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		0F896F192E90EE1C0077FFA2 /* Homework3 */ = {
+			isa = PBXGroup;
+			children = (
+				0F896F0F2E90EE1C0077FFA2 /* Fonts */,
+				0F896F102E90EE1C0077FFA2 /* AppDelegate.swift */,
+				0F896F112E90EE1C0077FFA2 /* Assets.xcassets */,
+				0F896F122E90EE1C0077FFA2 /* Info.plist */,
+				0F896F142E90EE1C0077FFA2 /* LaunchScreen.storyboard */,
+				0F896F162E90EE1C0077FFA2 /* Main.storyboard */,
+				0F896F172E90EE1C0077FFA2 /* SceneDelegate.swift */,
+				0F896F182E90EE1C0077FFA2 /* ViewController.swift */,
+			);
+			path = Homework3;
+			sourceTree = "<group>";
+		};
 		0FDB2B112E905A3C00AB7133 = {
 			isa = PBXGroup;
 			children = (
-				0FDB2B1C2E905A3C00AB7133 /* Homework3 */,
+				0F896F192E90EE1C0077FFA2 /* Homework3 */,
 				0FDB2B1B2E905A3C00AB7133 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -72,9 +94,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				0FDB2B1C2E905A3C00AB7133 /* Homework3 */,
 			);
 			name = Homework3;
 			packageProductDependencies = (
@@ -104,6 +123,7 @@
 			knownRegions = (
 				en,
 				Base,
+				tr,
 			);
 			mainGroup = 0FDB2B112E905A3C00AB7133;
 			minimizedProjectReferenceProxies = 1;
@@ -122,6 +142,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0F896F1A2E90EE1C0077FFA2 /* Assets.xcassets in Resources */,
+				0F896F1C2E90EE1C0077FFA2 /* LaunchScreen.storyboard in Resources */,
+				0F896F1D2E90EE1C0077FFA2 /* Main.storyboard in Resources */,
+				0F896F222E90EE2C0077FFA2 /* Michroma-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +156,34 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0F896F1E2E90EE1C0077FFA2 /* AppDelegate.swift in Sources */,
+				0F896F1F2E90EE1C0077FFA2 /* SceneDelegate.swift in Sources */,
+				0F896F202E90EE1C0077FFA2 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		0F896F142E90EE1C0077FFA2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0F896F132E90EE1C0077FFA2 /* Base */,
+				0F896F232E90F4650077FFA2 /* tr */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		0F896F162E90EE1C0077FFA2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0F896F152E90EE1C0077FFA2 /* Base */,
+				0F896F242E90F4650077FFA2 /* tr */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		0FDB2B2E2E905A3D00AB7133 /* Debug */ = {
@@ -147,6 +195,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Homework3/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bora Bank";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -178,6 +227,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Homework3/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bora Bank";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -205,6 +255,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -268,6 +319,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";

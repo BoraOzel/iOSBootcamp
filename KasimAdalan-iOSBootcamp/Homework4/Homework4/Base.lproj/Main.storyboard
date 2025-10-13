@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="4uj-Te-vlA">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Home View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="HomeViewController" customModule="Homework4" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Home" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="u8C-Cx-l1F">
+                                <rect key="frame" x="132" y="222" width="129" height="60"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="50"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qIt-i5-h9A">
+                                <rect key="frame" x="143.66666666666666" y="382" width="105.66666666666666" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="GO TO A">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="Hzd-qz-lFh" kind="show" id="wMB-0e-NZb"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AfS-CQ-fV1">
+                                <rect key="frame" x="143.33333333333334" y="469" width="106.66666666666666" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="GO TO ">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="X">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="r7R-Wc-muL" kind="show" id="558-XS-bhx"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="u8C-Cx-l1F" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="50" id="WaO-zx-JGj"/>
+                            <constraint firstItem="qIt-i5-h9A" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="YOd-p3-e7o"/>
+                            <constraint firstItem="AfS-CQ-fV1" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="dF5-JT-LvW"/>
+                            <constraint firstItem="AfS-CQ-fV1" firstAttribute="top" secondItem="qIt-i5-h9A" secondAttribute="bottom" constant="50" id="eNl-0V-yWE"/>
+                            <constraint firstItem="qIt-i5-h9A" firstAttribute="top" secondItem="u8C-Cx-l1F" secondAttribute="bottom" constant="100" id="t1F-Qv-VXg"/>
+                            <constraint firstItem="u8C-Cx-l1F" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="zjH-55-CeH"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="g30-Sa-OQH"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="641.98473282442751" y="100.70422535211269"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="kGU-Hd-WQ8">
+            <objects>
+                <viewController id="Hzd-qz-lFh" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qTS-FJ-WHM">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="A VİEW CONTROLLER" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="U9G-w5-hda">
+                                <rect key="frame" x="25" y="272" width="343" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="35"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="x5c-Ki-q8x">
+                                <rect key="frame" x="143" y="407.66666666666669" width="107" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="GO TO ">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="B">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="F9P-8R-c7v" kind="show" id="Vyl-j3-zGG"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="jtj-Kc-3Zr"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="U9G-w5-hda" firstAttribute="centerX" secondItem="qTS-FJ-WHM" secondAttribute="centerX" id="B0k-TD-hsB"/>
+                            <constraint firstItem="x5c-Ki-q8x" firstAttribute="centerX" secondItem="qTS-FJ-WHM" secondAttribute="centerX" id="Fii-NE-fSb"/>
+                            <constraint firstItem="x5c-Ki-q8x" firstAttribute="centerY" secondItem="qTS-FJ-WHM" secondAttribute="centerY" id="brD-oy-VQn"/>
+                            <constraint firstItem="U9G-w5-hda" firstAttribute="top" secondItem="jtj-Kc-3Zr" secondAttribute="top" constant="100" id="cnm-rk-Aig"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="9X8-Sr-DmM"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0Ns-dI-JeR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1772" y="-344"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="t8J-te-c5H">
+            <objects>
+                <viewController id="F9P-8R-c7v" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="peI-3p-tji">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="B VİEW CONTROLLER" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Qx-oA-uir">
+                                <rect key="frame" x="25.666666666666657" y="272" width="342" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="35"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Imb-be-gua">
+                                <rect key="frame" x="143" y="407.66666666666669" width="107" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="GO TO ">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="Y">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="eA9-yB-f5X" kind="show" id="UvC-ws-Tob"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gza-vP-18Q"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Imb-be-gua" firstAttribute="centerY" secondItem="peI-3p-tji" secondAttribute="centerY" id="J1d-sR-oDM"/>
+                            <constraint firstItem="6Qx-oA-uir" firstAttribute="centerX" secondItem="peI-3p-tji" secondAttribute="centerX" id="j6Y-Jq-I1c"/>
+                            <constraint firstItem="Imb-be-gua" firstAttribute="centerX" secondItem="peI-3p-tji" secondAttribute="centerX" id="jxw-O0-YWo"/>
+                            <constraint firstItem="6Qx-oA-uir" firstAttribute="top" secondItem="gza-vP-18Q" secondAttribute="top" constant="100" id="oA7-M8-wRk"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="jaT-ZJ-x0G"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NXY-nR-xLU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2982" y="-344"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="Pk3-TZ-1lk">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="4uj-Te-vlA" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="WDl-Oi-l3M">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="FcZ-Xt-APb"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OjO-ji-UIr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-283.20610687022901" y="100.70422535211269"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="iff-7M-1bk">
+            <objects>
+                <viewController id="r7R-Wc-muL" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zwJ-pQ-2OZ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="X VİEW CONTROLLER" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bED-So-MWa">
+                                <rect key="frame" x="25" y="272" width="343" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="35"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yS9-kg-WIS">
+                                <rect key="frame" x="143" y="407.66666666666669" width="107" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="GO TO ">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                        <fragment content="Y">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="eA9-yB-f5X" kind="show" id="H1x-c1-Aiv"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="4zK-z4-P6u"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="yS9-kg-WIS" firstAttribute="centerY" secondItem="zwJ-pQ-2OZ" secondAttribute="centerY" id="aTa-8J-b32"/>
+                            <constraint firstItem="yS9-kg-WIS" firstAttribute="centerX" secondItem="zwJ-pQ-2OZ" secondAttribute="centerX" id="mH3-Fy-gTK"/>
+                            <constraint firstItem="bED-So-MWa" firstAttribute="centerX" secondItem="zwJ-pQ-2OZ" secondAttribute="centerX" id="r8a-Q7-Ido"/>
+                            <constraint firstItem="bED-So-MWa" firstAttribute="top" secondItem="4zK-z4-P6u" secondAttribute="top" constant="100" id="uwc-33-xrm"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="RxG-dh-7mT"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vBe-fa-9tD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1771.7557251908397" y="574.64788732394368"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="jD2-ps-wmV">
+            <objects>
+                <viewController id="eA9-yB-f5X" customClass="YViewController" customModule="Homework4" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="rU8-JX-CY4">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Y VİEW CONTROLLER" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bPZ-X3-rG3">
+                                <rect key="frame" x="25.666666666666657" y="272" width="342" height="42"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="35"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="m3d-ew-peZ">
+                                <rect key="frame" x="154.66666666666666" y="407.66666666666669" width="84" height="37"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="HOME">
+                                            <attributes>
+                                                <font key="NSFont" size="20" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="homeButtonClicked:" destination="eA9-yB-f5X" eventType="touchUpInside" id="ZiH-z0-q06"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="chP-oB-dS1"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="m3d-ew-peZ" firstAttribute="centerX" secondItem="rU8-JX-CY4" secondAttribute="centerX" id="FWU-XR-aRl"/>
+                            <constraint firstItem="m3d-ew-peZ" firstAttribute="centerY" secondItem="rU8-JX-CY4" secondAttribute="centerY" id="Mjh-dX-Fpx"/>
+                            <constraint firstItem="bPZ-X3-rG3" firstAttribute="top" secondItem="chP-oB-dS1" secondAttribute="top" constant="100" id="Oav-8a-O10"/>
+                            <constraint firstItem="bPZ-X3-rG3" firstAttribute="centerX" secondItem="rU8-JX-CY4" secondAttribute="centerX" id="Wsa-F2-aXy"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="3ww-40-yv0"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IQZ-AJ-0OM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2981" y="575"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="UvC-ws-Tob"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

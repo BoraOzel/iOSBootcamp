@@ -15,16 +15,14 @@ class ViewController: UIViewController {
     }
 
     func setNavigationBar() {
-        
         self.navigationItem.title = "Bank"
         
         let appearance = UINavigationBarAppearance()
         appearance.backgroundColor = UIColor(named: "mainColor")
-        appearance.titleTextAttributes = [.foregroundColor : UIColor(named: "textColor1")!]
+        appearance.titleTextAttributes = [.foregroundColor: UIColor(named: "textColor1")!,
+                                          .font: UIFont(name: "Michroma-Regular", size: 22)!]
         
         navigationController?.navigationBar.standardAppearance = appearance
-        navigationController?.navigationBar.compactAppearance = appearance
-        navigationController?.navigationBar.scrollEdgeAppearance = appearance
     }
 
 }
