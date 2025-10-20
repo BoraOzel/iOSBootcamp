@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="jLi-9W-LXV">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Products-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="HomeViewController" customModule="ProductsApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="180" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="0n4-LN-rsw">
+                                <rect key="frame" x="0.0" y="172" width="393" height="612"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="productCell" rowHeight="180" id="QuC-9a-5KK" customClass="ProductTableViewCell" customModule="ProductsApp" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="180"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="QuC-9a-5KK" id="tWh-oo-74h">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="180"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NN8-gP-ELE">
+                                                    <rect key="frame" x="20" y="15" width="353" height="150"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="telefon" translatesAutoresizingMaskIntoConstraints="NO" id="nEs-qv-tad">
+                                                            <rect key="frame" x="16" y="15" width="120" height="120"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="120" id="WwR-x9-TjJ"/>
+                                                                <constraint firstAttribute="height" constant="120" id="XAE-La-S7h"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="6cw-cJ-Ahx">
+                                                            <rect key="frame" x="152" y="24" width="133.66666666666663" height="102"/>
+                                                            <subviews>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="iPhone 13" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mjK-4u-2Iv">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="85.666666666666671" height="24"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                                    <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="42999 ₺" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eU3-yg-RHH">
+                                                                    <rect key="frame" x="0.0" y="32" width="89.333333333333329" height="27.666666666666671"/>
+                                                                    <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Xti-5q-pEX">
+                                                                    <rect key="frame" x="0.0" y="67.666666666666671" width="133.66666666666666" height="34.333333333333329"/>
+                                                                    <state key="normal" title="Button"/>
+                                                                    <buttonConfiguration key="configuration" style="filled" title="ADD TO CART" cornerStyle="fixed"/>
+                                                                    <connections>
+                                                                        <action selector="addToCartButtonClicked:" destination="QuC-9a-5KK" eventType="touchUpInside" id="5hF-Gd-ysk"/>
+                                                                    </connections>
+                                                                </button>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                    <constraints>
+                                                        <constraint firstItem="nEs-qv-tad" firstAttribute="centerY" secondItem="NN8-gP-ELE" secondAttribute="centerY" id="3XE-Zv-7eR"/>
+                                                        <constraint firstItem="6cw-cJ-Ahx" firstAttribute="centerY" secondItem="NN8-gP-ELE" secondAttribute="centerY" id="A1Z-2G-wj7"/>
+                                                        <constraint firstItem="6cw-cJ-Ahx" firstAttribute="leading" secondItem="nEs-qv-tad" secondAttribute="trailing" constant="16" id="wzh-T4-cQd"/>
+                                                        <constraint firstItem="nEs-qv-tad" firstAttribute="leading" secondItem="NN8-gP-ELE" secondAttribute="leading" constant="16" id="x4W-WS-sFP"/>
+                                                    </constraints>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="bottomMargin" secondItem="NN8-gP-ELE" secondAttribute="bottom" id="902-T5-Pwq"/>
+                                                <constraint firstAttribute="trailingMargin" secondItem="NN8-gP-ELE" secondAttribute="trailing" id="TLi-16-xYq"/>
+                                                <constraint firstItem="NN8-gP-ELE" firstAttribute="top" secondItem="tWh-oo-74h" secondAttribute="topMargin" id="iyW-aN-IIS"/>
+                                                <constraint firstItem="NN8-gP-ELE" firstAttribute="leading" secondItem="tWh-oo-74h" secondAttribute="leadingMargin" id="mXR-SZ-UFw"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="nameLabel" destination="mjK-4u-2Iv" id="2m9-hc-KwA"/>
+                                            <outlet property="priceLabel" destination="eU3-yg-RHH" id="khy-jS-cYL"/>
+                                            <outlet property="productImageView" destination="nEs-qv-tad" id="fX5-1X-PhP"/>
+                                            <outlet property="productView" destination="NN8-gP-ELE" id="fue-u1-i4B"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="0n4-LN-rsw" secondAttribute="trailing" id="3IW-Uk-0KT"/>
+                            <constraint firstItem="0n4-LN-rsw" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="LOD-iA-KE2"/>
+                            <constraint firstItem="0n4-LN-rsw" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="MhD-2D-jSV"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="0n4-LN-rsw" secondAttribute="bottom" id="ZTV-4a-fjY"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Products" id="Hl8-7c-kmh"/>
+                    <connections>
+                        <outlet property="productsTableView" destination="0n4-LN-rsw" id="bdL-WB-BRX"/>
+                        <segue destination="Dbo-qu-VqP" kind="show" identifier="toDetailVC" id="7f7-U4-Kva"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="933.58778625954199" y="100.70422535211269"/>
+        </scene>
+        <!--Product Detail View Controller-->
+        <scene sceneID="QQv-me-uuU">
+            <objects>
+                <viewController id="Dbo-qu-VqP" customClass="ProductDetailViewController" customModule="ProductsApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="4zB-va-2yf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eIc-57-Lef">
+                                <rect key="frame" x="32" y="717" width="329" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="ADD TO CART" cornerStyle="fixed"/>
+                                <connections>
+                                    <action selector="addToCartButtonClicked:" destination="Dbo-qu-VqP" eventType="touchUpInside" id="NCq-Xl-nZR"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="telefon" translatesAutoresizingMaskIntoConstraints="NO" id="crj-25-K9J">
+                                <rect key="frame" x="68.666666666666686" y="256" width="256" height="256"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="42999 ₺" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y4J-UB-bTH">
+                                <rect key="frame" x="137.66666666666666" y="544" width="118" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="xQB-az-5Ox"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="crj-25-K9J" firstAttribute="centerX" secondItem="4zB-va-2yf" secondAttribute="centerX" id="caM-H8-nab"/>
+                            <constraint firstItem="eIc-57-Lef" firstAttribute="leading" secondItem="xQB-az-5Ox" secondAttribute="leading" constant="32" id="fOZ-Y5-8yw"/>
+                            <constraint firstItem="xQB-az-5Ox" firstAttribute="bottom" secondItem="eIc-57-Lef" secondAttribute="bottom" constant="32" id="fSP-OL-MzD"/>
+                            <constraint firstItem="Y4J-UB-bTH" firstAttribute="top" secondItem="crj-25-K9J" secondAttribute="bottom" constant="32" id="k3j-ck-ZuS"/>
+                            <constraint firstItem="crj-25-K9J" firstAttribute="top" secondItem="xQB-az-5Ox" secondAttribute="top" constant="32" id="syG-Kz-2eu"/>
+                            <constraint firstItem="xQB-az-5Ox" firstAttribute="trailing" secondItem="eIc-57-Lef" secondAttribute="trailing" constant="32" id="vmh-Gj-ksm"/>
+                            <constraint firstItem="Y4J-UB-bTH" firstAttribute="centerX" secondItem="4zB-va-2yf" secondAttribute="centerX" id="yrK-KG-Zrf"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="QcQ-JV-dD6"/>
+                    <connections>
+                        <outlet property="priceLabel" destination="Y4J-UB-bTH" id="AAT-HX-Ig7"/>
+                        <outlet property="productImageView" destination="crj-25-K9J" id="gTJ-dv-g7g"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7Qv-52-4Id" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1953" y="101"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="H3S-HA-Dfo">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="jLi-9W-LXV" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="5dT-ub-4cT">
+                        <rect key="frame" x="0.0" y="118" width="393" height="106"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="2wv-IM-b3q"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kSl-xZ-od3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="6.8702290076335872" y="100.70422535211269"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="telefon" width="256" height="256"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
